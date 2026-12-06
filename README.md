@@ -86,6 +86,12 @@ The site is built with [Eleventy](https://www.11ty.dev/) and published via GitHu
   endless line and are re-indented here with [Prettier](https://prettier.io/). Only whitespace is
   added: key order, number literals and string escapes are those of the original document.
 
+## Связанные инструменты / Related tools
+
+- [Telegram MTProto Swagger](https://fedorabakumets.github.io/mtproto-swagger/index-en.html) is an
+  open-source Telegram Client API reference that lets you browse methods and schemas, run MTProto
+  calls from the browser, and download OpenAPI JSON in 15 languages.
+
 ## Требования / Requirements
 
 - Node.js ≥ 20
